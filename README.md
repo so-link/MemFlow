@@ -5,8 +5,7 @@
 -----
 
 
-Paper Download: [CVPR2026](https://openaccess.thecvf.com/content/CVPR2026/papers/Lv_MemFlow_A_Lightweight_Forward_Memorizing_Framework_for_Quick_Domain_Adaptive_CVPR_2026_paper.pdf) [ArXiv](https://arxiv.org/pdf/2402.14598v3)
-
+Paper Link: [[CVPR2026](https://openaccess.thecvf.com/content/CVPR2026/papers/Lv_MemFlow_A_Lightweight_Forward_Memorizing_Framework_for_Quick_Domain_Adaptive_CVPR_2026_paper.pdf)] [[PDF](https://arxiv.org/pdf/2402.14598v3)]
 
 ### Framework
 
